@@ -1,0 +1,73 @@
+.blobs-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.7;
+}
+
+.blob-1 {
+  width: 60vw;
+  height: 60vw;
+  background-color: var(--jade-100);
+  top: -10vw;
+  left: -20vw;
+  animation: blob-float 60s infinite ease-in-out alternate;
+}
+
+.blob-2 {
+  width: 50vw;
+  height: 50vw;
+  background-color: var(--bg-paper-alt);
+  bottom: -10vw;
+  right: -10vw;
+  animation: blob-float 70s infinite ease-in-out alternate-reverse;
+}
+
+.blob-3 {
+  width: 40vw;
+  height: 40vw;
+  background-color: var(--jade-100);
+  top: 40%;
+  left: 40%;
+  animation: blob-float 80s infinite ease-in-out alternate;
+}
+
+@keyframes blob-float {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate(5vw, 5vw) rotate(180deg) scale(1.1);
+  }
+  100% {
+    transform: translate(-5vw, -5vw) rotate(360deg) scale(0.9);
+  }
+}
+
+.parallax-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-char {
+  position: absolute;
+  color: var(--ink-900);
+  user-select: none;
+}
